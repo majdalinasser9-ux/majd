@@ -12,13 +12,12 @@ I'm a **Data Science student** based in Vancouver, BC, passionate about turning 
 
 ## 📂 Projects
 
-<!-- Replace these with your real projects! -->
-
 | Project | Description | Tools |
 |--------|-------------|-------|
-| [Project Name](https://github.com/majdalinasser9-ux) | What it does in one sentence | Python |
-| [Project Name](https://github.com/majdalinasser9-ux) | What it does in one sentence | Python |
-| [Project Name](https://github.com/majdalinasser9-ux) | What it does in one sentence | Python |
+| [Amazon Grocery NLP](https://github.com/majdalinasser9-ux) | Natural language processing on Amazon grocery product data using Spark | Python, Spark, NLP |
+| [Intrusion Detection Classification](https://github.com/majdalinasser9-ux) | Machine learning model to classify and detect network intrusions | Python, ML |
+| [Data Analysis & Visualizations](https://github.com/majdalinasser9-ux) | Statistical analysis with correlation testing, hypothesis testing, and visualizations | Python |
+| [Finance Tracker](https://github.com/majdalinasser9-ux) | Personal finance tracking app built as a final project | Python |
 
 ---
 
@@ -33,4 +32,5 @@ I'm a **Data Science student** based in Vancouver, BC, passionate about turning 
 - 📧 majdalinasser9@gmail.com
 - 📍 Vancouver, BC
 - 💼 Open to **co-op / internship** roles in data science
+
 
